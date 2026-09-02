@@ -17,12 +17,11 @@ public class MyAccountPage extends BasePage{
 	
 	public boolean isMyAccPageExists() {
 		try {
-			MyaccHeader.isDisplayed();
+			return MyaccHeader.isDisplayed();
 	    }
 		catch (Exception e) {
-			System.out.println("My Account page is not displayed");
+			return false;
 		}
-		return true;
 	}
 	
 	public void clickLogoutLink() {

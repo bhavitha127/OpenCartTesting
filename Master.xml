@@ -8,8 +8,10 @@
   <parameter name="os" value="Windows"/>
   <parameter name="browser" value="chrome"/>
     <classes>
-      <class name="TestCase.TC01AccountRegister"/> 
+      <!-- <class name="TestCase.TC01AccountRegister"/> 
       <class name="TestCase.TC02LoginPageTest"/>
+      <class name="TestCase.TC03SearchProduct"/>-->
+      <class name="TestCase.TC04ProductAddToCart"/>
       <!--<class name="TestCase.TC01LoginDataDrivenTest"/>-->
     </classes>
   </test> <!-- Test -->
